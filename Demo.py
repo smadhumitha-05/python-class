@@ -1,0 +1,6 @@
+print('iswariya')
+print(9003388974)
+print('smadhumitha948@gmail.com')
+print('sanjeevirayan pettai')
+print('b,com')
+print('tindivanam')
