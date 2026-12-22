@@ -577,8 +577,6 @@ def productmenu():
 
 
 # ===============================ORDER MENU===============================
-
-
 def ordermenu():
     while True:
         print("\n--------WELCOME TO ORDER COLLECTION---------")
@@ -587,7 +585,8 @@ def ordermenu():
         print("2. Get All Orders")
         print("3. Get Orders By User ID")
         print("4. Update Delivery Status")
-        print("5. Exit")
+        print("5. Delete Order")
+        print("6. Exit")
 
         choice=input("Enter your choice:")
 
@@ -600,6 +599,8 @@ def ordermenu():
         elif choice=="4":
             update_delivery_status()
         elif choice=="5":
+            delete_order()
+        elif choice=="6":
             break
         else:
             print("Invalid choice⚠️")
