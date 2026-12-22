@@ -497,6 +497,17 @@ def update_delivery_status():
 
 
 # ==============================USER MENU====================================
+def delete_order():
+    try:
+        order_id=ObjectId(input("Enter order ID:"))
+        order=ordercollecttion.find_one_and_delete({"_id":order_id,"isdelivered":False})
+        if order:
+            productcollection.update_one({"_id":order["productID"]},{"$inc":{"stock":order["quantity"]}})
+            print("Order deleted")
+        else:
+            print("Order not found or already delivered")
+    except Exception as e:
+        print("Error:",e)
 
 def usermenu():
     while True:
